@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useForm } from 'react-hook-form';
@@ -18,6 +17,8 @@ import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 
+import emailjs from 'emailjs-com';
+
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
   email: z.string().email({ message: 'Please enter a valid email address.' }),
@@ -29,7 +30,7 @@ type FormValues = z.infer<typeof formSchema>;
 const ContactSection = () => {
   const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
-  
+
   const form = useForm<FormValues>({
     resolver: zodResolver(formSchema),
     defaultValues: {
@@ -38,20 +39,29 @@ const ContactSection = () => {
       message: '',
     },
   });
-  
+
   const onSubmit = async (data: FormValues) => {
     setIsSubmitting(true);
-    
-    // Simulate API call
+
     try {
-      // In a real app, you would send the data to your backend or EmailJS here
-      await new Promise(resolve => setTimeout(resolve, 1000));
-      
+      await emailjs.send(
+      'service_apgqkmd',
+      'template_zdsrz6o',
+      {
+        name: data.name,
+        email_id: data.email,
+        message: data.message,
+        time: new Date().toLocaleString(), // adds current time
+        
+      },
+      '4U-8DGM29Qx4ReY9_'
+      );
+
       toast({
         title: "Message sent!",
         description: "Thank you for your message. I'll get back to you soon.",
       });
-      
+
       form.reset();
     } catch (error) {
       toast({
@@ -67,7 +77,7 @@ const ContactSection = () => {
   return (
     <section id="contact" className="py-20 bg-secondary/50">
       <div className="container mx-auto px-4">
-        <motion.h2 
+        <motion.h2
           className="section-title"
           initial={{ opacity: 0, x: -20 }}
           whileInView={{ opacity: 1, x: 0 }}
@@ -76,7 +86,7 @@ const ContactSection = () => {
         >
           Contact
         </motion.h2>
-        
+
         <div className="max-w-md mx-auto">
           <motion.div
             className="bg-card p-8 rounded-lg shadow-md"
@@ -100,7 +110,7 @@ const ContactSection = () => {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="email"
@@ -114,7 +124,7 @@ const ContactSection = () => {
                     </FormItem>
                   )}
                 />
-                
+
                 <FormField
                   control={form.control}
                   name="message"
@@ -122,17 +132,17 @@ const ContactSection = () => {
                     <FormItem>
                       <FormLabel>Message</FormLabel>
                       <FormControl>
-                        <Textarea 
-                          placeholder="Your message" 
-                          className="min-h-[120px] resize-y" 
-                          {...field} 
+                        <Textarea
+                          placeholder="Your message"
+                          className="min-h-[120px] resize-y"
+                          {...field}
                         />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
                   )}
                 />
-                
+
                 <Button type="submit" disabled={isSubmitting} className="w-full">
                   {isSubmitting ? 'Sending...' : 'Send Message'}
                 </Button>
