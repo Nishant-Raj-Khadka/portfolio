@@ -12,16 +12,16 @@ const AboutSection = () => {
   const skills: Skill[] = [
     { name: 'HTML & CSS', level: 90 },
     { name: 'JavaScript', level: 85 },
-    { name: 'React', level: 80 },
-    { name: 'Node.js', level: 75 },
-    { name: 'UI/UX Design', level: 70 },
-    { name: 'TypeScript', level: 65 }
+    { name: 'React', level: 70 },
+    { name: 'Node.js', level: 65 },
+    { name: 'UI/UX Design', level: 60 },
+    { name: 'TypeScript', level: 80 }
   ];
   
   const socialLinks = [
-    { name: 'Github', icon: <Github size={20} />, url: 'https://github.com' },
-    { name: 'LinkedIn', icon: <Linkedin size={20} />, url: 'https://linkedin.com' },
-    { name: 'Instagram', icon: <Instagram size={20} />, url: 'https://instagram.com' },
+    { name: 'Github', icon: <Github size={20} />, url: 'https://github.com/Nishant-Raj-Khadka' },
+    { name: 'LinkedIn', icon: <Linkedin size={20} />, url: 'https://www.linkedin.com/in/nishant-raj-khadka-92091a279/' },
+    { name: 'Instagram', icon: <Instagram size={20} />, url: 'https://www.instagram.com/7nishant_7/' },
     { name: 'Twitter', icon: <Twitter size={20} />, url: 'https://twitter.com' },
   ];
 
@@ -47,17 +47,16 @@ const AboutSection = () => {
           >
             <h3 className="text-2xl font-bold mb-4">Who I Am</h3>
             <p className="text-muted-foreground mb-6">
-              I'm a passionate web developer with over 5 years of experience crafting digital experiences. 
-              I specialize in building modern, responsive web applications using cutting-edge technologies.
+               I'm a creative and dedicated web developer with a passion for transforming ideas into engaging digital experiences. 
+               With years of hands-on experience, I specialize in building modern, responsive web applications using the latest technologies.
             </p>
             <p className="text-muted-foreground mb-6">
-              My journey in web development began in college, where I discovered my passion for creating 
-              interactive user experiences. Since then, I've been constantly learning and evolving my skills
-              to stay at the forefront of the industry.
+              My journey in web development began in college, where I discovered my passion for creating interactive user experiences. 
+              Since then, I've been constantly learning and evolving my skills to stay at the forefront of the industry.
             </p>
             <p className="text-muted-foreground mb-6">
-              When I'm not coding, you can find me exploring nature trails, reading sci-fi novels, 
-              or experimenting with new cooking recipes.
+              When I’m not immersed in code, I’m usually exploring scenic trails, diving into sci-fi adventures, 
+              or experimenting with new recipes in the kitchen.
             </p>
             
             <div className="flex space-x-4 mt-8">

@@ -5,7 +5,7 @@ import { Button } from './ui/button';
 
 const HeroSection = () => {
   const [typedText, setTypedText] = useState('');
-  const fullText = 'Developer, Designer, Creative.';
+  const fullText = 'Developer, Designer, Creator.';
   
   useEffect(() => {
     let index = 0;

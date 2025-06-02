@@ -14,38 +14,38 @@ interface TimelineItem {
 const ResumeSection = () => {
   const education: TimelineItem[] = [
     {
-      period: '2018 - 2020',
-      title: 'Master of Computer Science',
-      organization: 'University of Technology',
+      period: '2019 - 2024',
+      title: 'Bachelor of informational Management',
+      organization: 'tribhuvan University',
       description: 'Specialized in Web Technologies and Human-Computer Interaction. Graduated with honors.'
     },
     {
-      period: '2014 - 2018',
-      title: 'Bachelor of Computer Science',
-      organization: 'State University',
-      description: 'Focused on Software Engineering and Design. Participated in multiple hackathons and coding competitions.'
+      period: '2017 - 2019',
+      title: 'Plus two in management',
+      organization: 'National examination board',
+      description: ' intrested in business management and entrepreneurship. Completed with firstdivison.'
     }
   ];
   
   const experience: TimelineItem[] = [
     {
-      period: '2022 - Present',
-      title: 'Senior Frontend Developer',
-      organization: 'Tech Innovations Inc.',
-      description: 'Lead developer for the company\'s flagship product. Implemented new features, improved performance, and mentored junior developers.'
+      period: 'Present',
+      title: 'Junior Web Developer & AI-Assisted Editor',
+      organization: 'Self-employed',
+      description:'Working on web projects using modern tools like GitHub and Vercel. Focused on customizing and editing existing websites, integrating AI tools to enhance productivity and automate tasks.',
     },
     {
-      period: '2020 - 2022',
-      title: 'Frontend Developer',
-      organization: 'Digital Solutions Ltd.',
-      description: 'Developed responsive web applications using React and Next.js. Collaborated with designers to implement pixel-perfect UIs.'
+      period: '2023 - 2024',
+      title: 'Frontend Assistant (Freelance Projects)',
+      organization: 'Various Clients',
+      description:'Assisted with editing and updating frontend components in existing web projects. Gained practical experience using version control (Git), deploying websites, and collaborating with other developers.'
     },
     {
-      period: '2018 - 2020',
+      period: '2022 - 2023',
       title: 'Web Developer Intern',
       organization: 'StartUp Studio',
-      description: 'Assisted in the development of multiple client websites. Gained experience in modern web technologies and agile methodologies.'
-    }
+      description:'Assisted in the development of multiple client websites. Gained experience in modern web technologies and agile methodologies.',
+    },
   ];
   
   const renderTimelineItems = (items: TimelineItem[]) => {
