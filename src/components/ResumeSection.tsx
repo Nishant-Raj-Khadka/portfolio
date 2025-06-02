@@ -15,7 +15,7 @@ const ResumeSection = () => {
   const education: TimelineItem[] = [
     {
       period: '2019 - 2024',
-      title: 'Bachelor of informational Management',
+      title: 'Bachelor of information Management',
       organization: 'tribhuvan University',
       description: 'Specialized in Web Technologies and Human-Computer Interaction. Graduated with honors.'
     },
