@@ -73,7 +73,7 @@ const Navbar = () => {
             onClick={() => handleNavigation("/")}
           >
             <img
-              src="https://res.cloudinary.com/dplvjyy58/image/upload/v1746181320/100_oeiffb.png"
+              src="https://res.cloudinary.com/dplvjyy58/image/upload/v1748861209/logo1_j7ygve.png"
               alt="Logo"
               className="h-8 w-auto object-contain"
             />
