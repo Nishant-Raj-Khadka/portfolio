@@ -22,24 +22,24 @@ const CertificatesSection = () => {
   const certificates: Certificate[] = [
     {
       id: 1,
-      title: 'Advanced React Development',
-      organization: 'Frontend Masters',
-      date: 'May 2023',
-      image: '/placeholder.svg'
+      title: 'Python and Django ',
+      organization: 'Brodway infosys',
+      date: 'November 2022',
+      image: 'https://res.cloudinary.com/dplvjyy58/image/upload/v1748762021/certificate_python_zpiflt.jpg'
     },
     {
       id: 2,
-      title: 'Full Stack Web Development',
-      organization: 'Udemy',
-      date: 'January 2023',
-      image: '/placeholder.svg'
+      title: '.NET Fundamentals',
+      organization: 'Great Learning Academy',
+      date: 'June 2024',
+      image: 'https://res.cloudinary.com/dplvjyy58/image/upload/v1748762021/certificatenet_kmrqaz.png'
     },
     {
       id: 3,
       title: 'UI/UX Design Fundamentals',
-      organization: 'Design Academy',
-      date: 'October 2022',
-      image: '/placeholder.svg'
+      organization: 'Great Learning Academy',
+      date: 'August 2024',
+      image: 'https://res.cloudinary.com/dplvjyy58/image/upload/v1748762021/certificate_ui_ux_edno53.png'
     },
     {
       id: 4,

@@ -70,12 +70,12 @@ const ProjectsSection = () => {
     },
     {
       id: 6,
-      title: 'Blogging Platform',
-      description: 'A feature-rich blogging platform with markdown editor, user authentication, and content management.',
+      title: 'Astro insight',
+      description: 'it consists of love calculator , kundali matching , rasifal etc.',
       technologies: ['React', 'Express', 'PostgreSQL', 'Auth0'],
       github: 'https://github.com',
-      liveDemo: 'https://example.com',
-      image: '/placeholder.svg',
+      liveDemo: 'https://vedic-nishant-raj-khadkas-projects.vercel.app/',
+      image: 'https://res.cloudinary.com/dplvjyy58/image/upload/v1748850833/astroinsight_xtrvof.png',
       isMajor: true
     }
   ];

@@ -15,10 +15,10 @@ interface MusicContextType {
 const MusicContext = createContext<MusicContextType | undefined>(undefined);
 
 const musicTracks = {
-  sad: '/music/sad.mp3',
-  romantic: '/music/romantic.mp3',
-  chill: '/music/chill.mp3',
-  motivational: '/music/motivation.mp3'
+  sad: 'https://res.cloudinary.com/dplvjyy58/video/upload/v1748848478/sad_xotinz.mp3',
+  romantic: 'https://res.cloudinary.com/dplvjyy58/video/upload/v1748848479/romantic_zh3mpl.mp3',
+  chill: 'https://res.cloudinary.com/dplvjyy58/video/upload/v1748848477/chill_cufj0w.mp3',
+  motivational: 'https://res.cloudinary.com/dplvjyy58/video/upload/v1748848477/motivation_egrg1h.mp3'
 };
 
 export const MusicProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {

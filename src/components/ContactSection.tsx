@@ -7,7 +7,6 @@ import { Button } from './ui/button';
 import {
   Form,
   FormControl,
-  FormDescription,
   FormField,
   FormItem,
   FormLabel,
@@ -16,12 +15,13 @@ import {
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { useToast } from '@/hooks/use-toast';
-
 import emailjs from 'emailjs-com';
 
+// ✅ Add phone validation
 const formSchema = z.object({
   name: z.string().min(2, { message: 'Name must be at least 2 characters.' }),
   email: z.string().email({ message: 'Please enter a valid email address.' }),
+  phone: z.string().min(5, { message: 'Please enter a valid phone number.' }),
   message: z.string().min(10, { message: 'Message must be at least 10 characters.' }),
 });
 
@@ -36,6 +36,7 @@ const ContactSection = () => {
     defaultValues: {
       name: '',
       email: '',
+      phone: '',
       message: '',
     },
   });
@@ -45,29 +46,29 @@ const ContactSection = () => {
 
     try {
       await emailjs.send(
-      'service_apgqkmd',
-      'template_zdsrz6o',
-      {
-        name: data.name,
-        email_id: data.email,
-        message: data.message,
-        time: new Date().toLocaleString(), // adds current time
-        
-      },
-      '4U-8DGM29Qx4ReY9_'
+        'service_apgqkmd',
+        'template_zdsrz6o',
+        {
+          name: data.name,
+          email_id: data.email,     // ✅ must match template
+          contact_id: data.phone,   // ✅ must match template
+          message: data.message,
+          time: new Date().toLocaleString(),
+        },
+        '4U-8DGM29Qx4ReY9_'
       );
 
       toast({
-        title: "Message sent!",
+        title: 'Message sent!',
         description: "Thank you for your message. I'll get back to you soon.",
       });
 
       form.reset();
     } catch (error) {
       toast({
-        title: "Error",
-        description: "There was a problem sending your message. Please try again.",
-        variant: "destructive",
+        title: 'Error',
+        description: 'There was a problem sending your message. Please try again.',
+        variant: 'destructive',
       });
     } finally {
       setIsSubmitting(false);
@@ -119,6 +120,21 @@ const ContactSection = () => {
                       <FormLabel>Email</FormLabel>
                       <FormControl>
                         <Input placeholder="Your email" type="email" {...field} />
+                      </FormControl>
+                      <FormMessage />
+                    </FormItem>
+                  )}
+                />
+
+                {/* ✅ Phone Number Field */}
+                <FormField
+                  control={form.control}
+                  name="phone"
+                  render={({ field }) => (
+                    <FormItem>
+                      <FormLabel>Phone</FormLabel>
+                      <FormControl>
+                        <Input placeholder="Your phone number" type="tel" {...field} />
                       </FormControl>
                       <FormMessage />
                     </FormItem>
