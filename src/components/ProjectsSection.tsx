@@ -70,7 +70,7 @@ const ProjectsSection = () => {
     },
     {
       id: 6,
-      title: 'Astro insight',
+      title: 'Astro insights',
       description: 'it consists of love calculator , kundali matching , rasifal etc.',
       technologies: ['React', 'Express', 'PostgreSQL', 'Auth0'],
       github: 'https://github.com',
