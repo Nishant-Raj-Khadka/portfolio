@@ -1,3 +1,4 @@
+import DragonIntro from '@/components/DragonIntro';
 
 import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
@@ -29,6 +30,7 @@ const Index = () => {
 
   return (
     <ThemeProvider>
+      <DragonIntro />
       <MusicProvider>
         <AnimatePresence>
           <motion.div
