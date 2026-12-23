@@ -15,7 +15,7 @@ import Footer from '@/components/Footer';
 const Index = () => {
   useEffect(() => {
     // Set page title and meta description for SEO
-    document.title = 'Nishant RAj Khadka - Web Developer Portfolio';
+    document.title = 'Nishant RAj Khadka - QA Portfolio';
     
     // Create meta description if it doesn't exist
     let metaDescription = document.querySelector('meta[name="description"]');
@@ -24,7 +24,7 @@ const Index = () => {
       metaDescription.setAttribute('name', 'description');
       document.head.appendChild(metaDescription);
     }
-    metaDescription.setAttribute('content', 'Professional portfolio of John Doe, a passionate web developer specializing in modern web applications.');
+    metaDescription.setAttribute('content', 'QA portfolio of Nishant Raj Khadka: manual testing, Selenium automation and bug reports.');
   }, []);
 
   return (

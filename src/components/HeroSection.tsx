@@ -5,7 +5,7 @@ import { Button } from './ui/button';
 
 const HeroSection = () => {
   const [typedText, setTypedText] = useState('');
-  const fullText = 'Developer, Designer, Creator.';
+  const fullText = 'QA Intern Candidate | Manual & Automation';
   
   useEffect(() => {
     let index = 0;
@@ -31,11 +31,7 @@ const HeroSection = () => {
           transition={{ duration: 0.8 }}
         >
           <div className="mb-8 rounded-full overflow-hidden w-40 h-40 mx-auto border-4 border-accent">
-            <img src="https://res.cloudinary.com/dplvjyy58/image/upload/v1746182079/1122_ixh98y.jpg" alt="Image" />
-
-              alt="Profile" 
-              className="w-full h-full object-cover" 
-            
+            <img src="https://res.cloudinary.com/dplvjyy58/image/upload/v1746182079/1122_ixh98y.jpg" alt="Nishant Raj Khadka" className="w-full h-full object-cover" />
           </div>
           
           <motion.h1 
@@ -44,7 +40,7 @@ const HeroSection = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.2, duration: 0.8 }}
           >
-            Nishant RAj Khadka
+            Nishant Raj Khadka
           </motion.h1>
           
           <motion.div
@@ -62,7 +58,7 @@ const HeroSection = () => {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.6, duration: 0.8 }}
           >
-            Creating impactful digital experiences through code and design. Passionate about building useful, beautiful solutions to meaningful problems.
+            I test web apps, write clear bug reports and automate test flows with Selenium and Java.
           </motion.p>
           
           <motion.div

@@ -13,39 +13,14 @@ interface TimelineItem {
 
 const ResumeSection = () => {
   const education: TimelineItem[] = [
-    {
-      period: '2019 - 2024',
-      title: 'Bachelor of information Management',
-      organization: 'tribhuvan University',
-      description: 'Specialized in Web Technologies and Human-Computer Interaction. Graduated with honors.'
-    },
-    {
-      period: '2017 - 2019',
-      title: 'Plus two in management',
-      organization: 'National examination board',
-      description: ' intrested in business management and entrepreneurship. Completed with firstdivison.'
-    }
+    { period: 'Ongoing', title: 'Software Quality Assurance Course', organization: 'Broadway Infosys', description: 'QA fundamentals, manual and automation testing.' },
+    { period: '2019 - 2024', title: 'Bachelor of Information Management', organization: 'Orchid International College', description: 'CGPA 3.31' },
+    { period: '2017 - 2019', title: '+2 in Management', organization: 'National Examination Board', description: 'First division.' }
   ];
   
   const experience: TimelineItem[] = [
-    {
-      period: 'Present',
-      title: 'Junior Web Developer & AI-Assisted Editor',
-      organization: 'Self-employed',
-      description:'Working on web projects using modern tools like GitHub and Vercel. Focused on customizing and editing existing websites, integrating AI tools to enhance productivity and automate tasks.',
-    },
-    {
-      period: '2023 - 2024',
-      title: 'Frontend Assistant (Freelance Projects)',
-      organization: 'Various Clients',
-      description:'Assisted with editing and updating frontend components in existing web projects. Gained practical experience using version control (Git), deploying websites, and collaborating with other developers.'
-    },
-    {
-      period: '2022 - 2023',
-      title: 'Web Developer Intern',
-      organization: 'StartUp Studio',
-      description:'Assisted in the development of multiple client websites. Gained experience in modern web technologies and agile methodologies.',
-    },
+    { period: 'Nov 2024 - Present', title: 'Supervisor', organization: 'TWB Creatives Pvt. Ltd.', description: 'Team coordination, WooCommerce product management, Meta Ads, client content and documentation.' },
+    { period: 'Feb 2023 - Jan 2024', title: 'Junior Networking Assistant', organization: 'Blackardy Pvt. Ltd.', description: 'Supported networking tasks.' }
   ];
   
   const renderTimelineItems = (items: TimelineItem[]) => {

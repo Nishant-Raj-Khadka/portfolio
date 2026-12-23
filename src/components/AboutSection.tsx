@@ -3,19 +3,12 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Github, Linkedin, Instagram, Twitter } from 'lucide-react';
 
-interface Skill {
-  name: string;
-  level: number;
-}
-
 const AboutSection = () => {
-  const skills: Skill[] = [
-    { name: 'HTML & CSS', level: 90 },
-    { name: 'JavaScript', level: 85 },
-    { name: 'React', level: 70 },
-    { name: 'Node.js', level: 65 },
-    { name: 'UI/UX Design', level: 60 },
-    { name: 'TypeScript', level: 80 }
+  const skills = [
+    { group: 'Testing', items: 'Manual testing, test cases, bug reporting, FR/NFR documents' },
+    { group: 'Automation', items: 'Selenium WebDriver, Java, JUnit 5, Maven' },
+    { group: 'Tools', items: 'Jira, Git, GitHub, SQL, IntelliJ IDEA' },
+    { group: 'Learning', items: 'Playwright, TypeScript, GitHub Actions, API testing with Postman' },
   ];
   
   const socialLinks = [
@@ -47,12 +40,10 @@ const AboutSection = () => {
           >
             <h3 className="text-2xl font-bold mb-4">Who I Am</h3>
             <p className="text-muted-foreground mb-6">
-               I'm a creative and dedicated web developer with a passion for transforming ideas into engaging digital experiences. 
-               With years of hands-on experience, I specialize in building modern, responsive web applications using the latest technologies.
+               I'm a BIM graduate moving into software quality assurance. I enjoy finding where an app breaks and explaining it in plain English.
             </p>
             <p className="text-muted-foreground mb-6">
-              My journey in web development began in college, where I discovered my passion for creating interactive user experiences. 
-              Since then, I've been constantly learning and evolving my skills to stay at the forefront of the industry.
+              I'm currently studying SQA at Broadway Infosys and practising on real sites like SauceDemo. My web background helps me understand what I'm testing.
             </p>
             <p className="text-muted-foreground mb-6">
               When I’m not immersed in code, I’m usually exploring scenic trails, diving into sci-fi adventures, 
@@ -83,25 +74,11 @@ const AboutSection = () => {
           >
             <h3 className="text-2xl font-bold mb-4">My Skills</h3>
             <div className="space-y-6">
-              {skills.map((skill, index) => (
-                <motion.div 
-                  key={skill.name}
-                  initial={{ opacity: 0, width: 0 }}
-                  whileInView={{ opacity: 1, width: '100%' }}
-                  viewport={{ once: true }}
-                  transition={{ duration: 0.5, delay: 0.1 * index }}
-                >
-                  <div className="flex justify-between mb-2">
-                    <span className="font-medium">{skill.name}</span>
-                    <span className="text-muted-foreground">{skill.level}%</span>
-                  </div>
-                  <div className="skill-progress">
-                    <div 
-                      className="skill-progress-bar" 
-                      style={{ width: `${skill.level}%` }}
-                    ></div>
-                  </div>
-                </motion.div>
+              {skills.map((skill) => (
+                <div key={skill.group}>
+                  <p className="font-medium">{skill.group}</p>
+                  <p className="text-muted-foreground">{skill.items}</p>
+                </div>
               ))}
             </div>
           </motion.div>
